@@ -1,0 +1,22 @@
+{
+  "_comment": "Mapea roles internos a licencia y grupos por defecto. Copia este archivo a licenses.json y rellénalo con los datos reales de tu tenant. licenses.json está ignorado por git.",
+  "roles": {
+    "empleado-base": {
+      "licenseSkuPartNumber": "SPE_E3",
+      "defaultGroupIds": [
+        "00000000-0000-0000-0000-000000000001"
+      ]
+    },
+    "comercial": {
+      "licenseSkuPartNumber": "SPE_E3",
+      "defaultGroupIds": [
+        "00000000-0000-0000-0000-000000000001",
+        "00000000-0000-0000-0000-000000000002"
+      ]
+    },
+    "externo": {
+      "licenseSkuPartNumber": "EXCHANGESTANDARD",
+      "defaultGroupIds": []
+    }
+  }
+}

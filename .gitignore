@@ -1,0 +1,15 @@
+# Configuración real del tenant (nunca subir)
+M365AdminToolkit/config/licenses.json
+
+# Secretos / credenciales
+*.secret
+*.pfx
+.env
+
+# Salidas de informes
+*.csv
+*.log
+
+# PowerShell / Pester
+testResults.xml
+coverage.xml
